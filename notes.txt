@@ -1,0 +1,18 @@
+
+PART I
+Apa sih HTML ?
+
+HTML = hypertext markup language
+
+TAG 
+
+Software : 
+- Code Editor ? 
+---> Visual Code, Sublime, Atom, Notepad++
+
+- Browser ? 
+Chrome, Firefox, Edge, Safari, Opera
+
+
+
+
